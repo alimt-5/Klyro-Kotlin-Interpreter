@@ -1,0 +1,4 @@
+# A first Klyro program
+var name = "Klyro";
+print("Hello from " + name);
+print(2 + 3 * 4);

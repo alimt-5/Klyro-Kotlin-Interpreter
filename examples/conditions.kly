@@ -1,0 +1,6 @@
+var score = 87;
+if (score >= 90) {
+    print("Excellent");
+} else {
+    print("Keep learning");
+}

@@ -1,0 +1,11 @@
+# First 100 Fibonacci numbers
+var previous = 0;
+var current = 1;
+var index = 0;
+while (index < 90) {
+    print(previous);
+    var nextValue = previous + current;
+    previous = current;
+    current = nextValue;
+    index = index + 1;
+}

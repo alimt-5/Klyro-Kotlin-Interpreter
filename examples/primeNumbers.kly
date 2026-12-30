@@ -1,0 +1,21 @@
+# Find prime numbers from 2 to 50
+var number = 2;
+
+while (number <= 50) {
+    var divisor = 2;
+    var isPrime = true;
+
+    while (divisor < number and isPrime) {
+        if (number % divisor == 0) {
+            isPrime = false;
+        }
+
+        divisor = divisor + 1;
+    }
+
+    if (isPrime) {
+        print(number);
+    }
+
+    number = number + 1;
+}

@@ -1,0 +1,12 @@
+# Euclidean algorithm: GCD
+var a = 252;
+var b = 105;
+
+while (b != 0) {
+    var remainder = a % b;
+    a = b;
+    b = remainder;
+}
+
+print("Greatest common divisor:");
+print(a);
